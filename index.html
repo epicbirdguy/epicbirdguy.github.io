@@ -187,6 +187,69 @@
       @media (prefers-reduced-motion: reduce) {
         *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
       }
+      :root {
+        --ink: #f1f2f4;
+        --muted: #b6bbc5;
+        --night: #22242a;
+        --panel: #181a20;
+        --panel-light: #20232a;
+        --purple: #ffd84d;
+        --yellow: #ffd84d;
+        --line: #343841;
+      }
+      body { background: #22242a; }
+      .topbar { background: #181a20; backdrop-filter: none; }
+      main {
+        width: min(1040px, calc(100% - 32px));
+        margin: 20px auto;
+        overflow: hidden;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background: var(--panel);
+      }
+      .hero { padding: 48px 0; }
+      .hero::before, .hero::after { display: none; }
+      .hero-grid { grid-template-columns: 1.15fr .85fr; gap: 34px; }
+      .eyebrow, .kicker { color: var(--yellow); }
+      h1 { max-width: none; font-size: clamp(2.4rem, 5vw, 3.4rem); line-height: 1.1; letter-spacing: -.045em; }
+      h1 span { color: var(--yellow); }
+      .hero-copy { font-size: 1rem; }
+      .button { border-radius: 6px; box-shadow: none; transition: background .18s ease, color .18s ease; }
+      .button:hover { transform: none; }
+      .button-primary { background: var(--yellow); }
+      .button-primary:hover { background: #ffe580; }
+      .button-secondary { border-color: #555b66; background: transparent; }
+      .mascot-card { min-height: 230px; border-color: var(--line); border-radius: 9px; background: var(--panel-light); box-shadow: none; }
+      .mascot-card::before, .mascot-card::after, .spark { display: none; }
+      .profile-photo { width: min(150px, 52%); border-width: 3px; animation: none; }
+      .section { padding: 40px 0; }
+      .section-heading { align-items: start; margin-bottom: 20px; }
+      .section-heading h2 { font-size: 1.65rem; letter-spacing: -.035em; }
+      .card { border-radius: 8px; background: var(--panel); }
+      .about-note, .creator-feature, .contact { background: var(--panel); box-shadow: none; }
+      .brick-banner, .slop-banner, .happi-banner, .zombie-banner { background: var(--panel-light); }
+      .projects, .skills-grid, .link-groups { gap: 12px; }
+      .project-banner { min-height: 125px; padding: 16px; }
+      .project-banner::after { display: none; }
+      .project-banner h3 { font-size: 1.6rem; letter-spacing: -.035em; text-shadow: none; }
+      .project-art { height: 170px; }
+      .project-content, .about-copy, .about-note, .creator-details, .service-card, .link-group { padding: 18px; }
+      .tag { border-color: var(--line); border-radius: 999px; background: transparent; color: var(--muted); font: inherit; font-size: .73rem; }
+      .feature-list li::before { color: var(--yellow); }
+      .milestone { border-top-color: var(--yellow); }
+      .milestone strong { color: var(--yellow); }
+      .contact { padding: 28px; border-color: var(--line); border-radius: 8px; }
+      .about-subsection { margin-top: 36px; }
+      .link-list a, .link-list .link-text { border-color: var(--line); border-radius: 6px; }
+      .link-list a:hover { border-color: var(--yellow); color: var(--yellow); }
+      .link-list a span { color: var(--yellow); }
+      @media (max-width: 760px) {
+        main { width: min(100% - 20px, 1040px); margin: 10px auto; }
+        .hero { padding: 36px 0; }
+        .hero-grid { grid-template-columns: 1fr; gap: 22px; }
+        .section { padding: 32px 0; }
+        .section-heading { gap: 8px; }
+      }
     </style>
   </head>
   <body>
@@ -209,7 +272,7 @@
         <div class="hero-grid wrap">
           <div>
             <p class="eyebrow">Game developer · Creator · Digital designer</p>
-            <h1>Making games<br>with a <span>skibaby passion.</span></h1>
+            <h1>Hi, I’m <span>epic bird guy</span></h1>
             <p class="hero-copy">Hey, I’m Epic Bird Guy. I build original Roblox experiences, dream up playful mechanics, and make gaming videos along the way.</p>
             <div class="actions">
               <a class="button button-primary" href="#about">Explore my games <span aria-hidden="true">↓</span></a>
