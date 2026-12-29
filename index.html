@@ -62,7 +62,7 @@
       .mascot-card { position: relative; min-height: 350px; display: grid; place-items: center; overflow: hidden; border: 1px solid rgba(255,255,255,.13); border-radius: 18px; background: linear-gradient(145deg, #332650, #211b30 62%, #332648); box-shadow: 0 24px 70px rgba(0,0,0,.24); }
       .mascot-card::before { content: ""; position: absolute; inset: 18px; border: 1px dashed rgba(255,255,255,.15); border-radius: 11px; }
       .mascot-card::after { content: "CREATIVE MODE: ON"; position: absolute; bottom: 23px; color: rgba(248,244,255,.62); font: 700 .68rem var(--pixel); letter-spacing: .1em; }
-      .mascot { width: min(235px, 62%); height: auto; filter: drop-shadow(0 16px 12px rgba(0,0,0,.28)); animation: bob 3.4s ease-in-out infinite; }
+      .profile-photo { width: min(225px, 62%); aspect-ratio: 1; object-fit: cover; border: 5px solid var(--yellow); border-radius: 50%; box-shadow: 0 0 0 8px rgba(255,216,77,.12), 0 16px 12px rgba(0,0,0,.28); animation: bob 3.4s ease-in-out infinite; }
       .spark { position: absolute; color: var(--yellow); font-family: var(--pixel); animation: twinkle 2.4s ease-in-out infinite; }
       .spark.one { left: 19%; top: 23%; font-size: 26px; }.spark.two { right: 17%; top: 34%; font-size: 17px; animation-delay: .6s; }.spark.three { right: 23%; bottom: 25%; font-size: 24px; animation-delay: 1s; }
       @keyframes bob { 0%,100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-9px) rotate(2deg); } }
@@ -185,23 +185,9 @@
               <a class="button button-secondary" href="https://www.youtube.com/@epicbirdguy" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
             </div>
           </div>
-          <div class="mascot-card" aria-label="Illustration of the Epic Bird Guy mascot, a yellow bird in pixel sunglasses and a gold top hat">
+          <div class="mascot-card">
             <span class="spark one" aria-hidden="true">✦</span><span class="spark two" aria-hidden="true">✧</span><span class="spark three" aria-hidden="true">✦</span>
-            <svg class="mascot" viewBox="0 0 240 240" role="img" aria-labelledby="bird-title">
-              <title id="bird-title">Yellow bird mascot with pixel sunglasses and a golden top hat</title>
-              <ellipse cx="121" cy="203" rx="76" ry="13" fill="#16111f" opacity=".35"/>
-              <path d="M53 119c0-47 30-78 72-78 40 0 67 31 67 72 0 43-30 75-73 75-39 0-66-27-66-69Z" fill="#ffd84d" stroke="#d49d25" stroke-width="5"/>
-              <path d="m63 122-34 15 36 12" fill="#f49a39" stroke="#cf722e" stroke-width="4" stroke-linejoin="round"/>
-              <path d="M79 153c14 10 39 13 59 3" fill="none" stroke="#cf8d24" stroke-width="4" stroke-linecap="round"/>
-              <path d="M73 87h39v29H73zM125 87h39v29h-39z" fill="#171321" stroke="#403456" stroke-width="4"/>
-              <path d="M112 94h13M78 93h10M148 93h10" stroke="#fff" stroke-width="3" opacity=".75"/>
-              <path d="M85 65V42c0-12 8-20 18-20h35c11 0 18 8 18 20v23" fill="#c78225" stroke="#81531e" stroke-width="5"/>
-              <path d="M81 45h78v13H81z" fill="#ffd84d" stroke="#81531e" stroke-width="4"/>
-              <path d="M95 31h52" stroke="#ffe89a" stroke-width="5" stroke-linecap="round"/>
-              <path d="m103 22 5-7 5 7 7-5 5 7 7-5 5 7" fill="none" stroke="#fff0a8" stroke-width="3"/>
-              <path d="M95 184v14m44-14v14" stroke="#f49a39" stroke-width="7" stroke-linecap="round"/>
-              <path d="M82 200h24m21 0h24" stroke="#f49a39" stroke-width="7" stroke-linecap="round"/>
-            </svg>
+            <img class="profile-photo" src="profile.png" alt="Epic Bird Guy">
           </div>
         </div>
       </section>
