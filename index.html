@@ -81,11 +81,17 @@
       .about-note blockquote { margin: 0; font-size: 1.22rem; font-weight: 750; line-height: 1.42; }
       .about-note blockquote span { color: var(--yellow); }
       .note-label { margin: 23px 0 0; color: var(--muted); font: 700 .72rem var(--pixel); letter-spacing: .08em; }
+      .about-details { margin-top: 16px; }
+      .about-details p { margin: 0 0 9px; color: var(--muted); font-size: .9rem; }
+      .about-details a { color: var(--yellow); text-decoration-color: rgba(255,216,77,.45); text-underline-offset: 3px; }
       .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+      .projects-archive { margin-top: 20px; }
       .project-card { overflow: hidden; }
       .project-banner { position: relative; min-height: 190px; overflow: hidden; padding: 23px; display: flex; flex-direction: column; justify-content: space-between; }
       .brick-banner { background: linear-gradient(135deg, #3e2855, #7445a0 58%, #b76055); }
       .slop-banner { background: linear-gradient(135deg, #28407a, #603db0 58%, #d54d8b); }
+      .happi-banner { background: linear-gradient(135deg, #377255, #8fbf68 58%, #e8ca76); }
+      .zombie-banner { background: linear-gradient(135deg, #312940, #62516d 58%, #985d60); }
       .project-banner::after { content: ""; position: absolute; width: 175px; height: 175px; right: 12px; bottom: -85px; border: 25px solid rgba(255,255,255,.14); transform: rotate(45deg); }
       .project-index { position: relative; z-index: 1; font: 700 .72rem var(--pixel); letter-spacing: .12em; color: rgba(255,255,255,.8); }
       .project-banner h3 { position: relative; z-index: 1; margin: 0; font-size: 2.45rem; line-height: 1; letter-spacing: -.06em; text-shadow: 2px 3px 0 rgba(0,0,0,.24); }
@@ -98,6 +104,15 @@
       .feature-list li::before { content: "✦"; position: absolute; left: 0; top: 1px; color: var(--yellow); font-size: .68rem; }
       .project-footer { margin-top: 20px; padding-top: 15px; border-top: 1px solid var(--line); color: var(--muted); font-size: .8rem; }
       .project-footer strong { color: var(--yellow); }
+      .project-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 17px; }
+      .project-links .button { padding: 9px 12px; font-size: .82rem; }
+      .trailer-card { overflow: hidden; }
+      .video-frame { position: relative; aspect-ratio: 16 / 9; background: #100d18; }
+      .video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+      .trailer-caption { padding: 18px 21px; display: flex; align-items: center; justify-content: space-between; gap: 15px; }
+      .trailer-caption h3 { margin: 0 0 3px; font-size: 1.05rem; }
+      .trailer-caption p { margin: 0; color: var(--muted); font-size: .85rem; }
+      .trailer-caption .button { flex: 0 0 auto; padding: 9px 12px; font-size: .8rem; }
       .skills-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 13px; }
       .skill-card { min-height: 158px; padding: 19px; }
       .skill-icon { display: inline-grid; width: 34px; height: 34px; margin-bottom: 13px; place-items: center; border: 1px solid rgba(255,216,77,.25); border-radius: 8px; background: rgba(255,216,77,.09); color: var(--yellow); font: 700 .9rem var(--pixel); }
@@ -119,6 +134,18 @@
       .milestone strong { display: block; margin-bottom: 6px; color: var(--yellow); font-size: 1.65rem; letter-spacing: -.05em; }
       .milestone span { color: var(--muted); font-size: .82rem; }
       .milestone-note { margin: 15px 0 0; color: #92879f; font-size: .76rem; }
+      .service-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+      .service-card { padding: 25px; }
+      .service-card h3 { margin-bottom: 8px; }
+      .service-card p { color: var(--muted); }
+      .price { margin: 14px 0; color: var(--yellow); font-size: 1.7rem; font-weight: 850; letter-spacing: -.04em; }
+      .service-list { padding-left: 19px; margin-bottom: 0; color: #ddd5e9; }
+      .service-list li + li { margin-top: 7px; }
+      .disclaimer { margin: 16px 0 0; color: var(--muted); font-size: .84rem; }
+      .hiring-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 11px; padding: 0; margin: 15px 0 0; list-style: none; }
+      .hiring-list li { padding: 14px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel-light); }
+      .hiring-list strong { display: block; margin-bottom: 4px; color: var(--yellow); }
+      .hiring-list span { color: var(--muted); font-size: .8rem; }
       .contact { position: relative; overflow: hidden; padding: 44px; display: flex; justify-content: space-between; align-items: center; gap: 30px; border: 1px solid rgba(255,216,77,.24); border-radius: 15px; background: linear-gradient(115deg, #332448, #211b30 70%); }
       .contact h2 { margin: 0 0 8px; font-size: clamp(1.8rem, 4vw, 2.6rem); letter-spacing: -.05em; }
       .contact p { max-width: 510px; margin: 0; color: var(--muted); }
@@ -134,6 +161,9 @@
         .section { padding: 58px 0; }
         .section-heading { align-items: start; flex-direction: column; gap: 12px; }
         .projects { grid-template-columns: 1fr; }
+        .service-grid { grid-template-columns: 1fr; }
+        .hiring-list { grid-template-columns: 1fr; }
+        .trailer-caption { align-items: start; flex-direction: column; }
         .skills-grid { grid-template-columns: 1fr 1fr; }
         .milestones { grid-template-columns: 1fr 1fr; }
         .contact { align-items: start; flex-direction: column; padding: 29px; }
@@ -168,6 +198,7 @@
           <a href="#projects">Projects</a>
           <a href="#skills">Skills</a>
           <a href="#creator">Videos</a>
+          <a href="#commissions">Commissions</a>
           <a class="nav-cta" href="#contact">Say hello ↗</a>
         </div>
       </nav>
@@ -184,6 +215,10 @@
               <a class="button button-primary" href="#projects">Explore my games <span aria-hidden="true">↓</span></a>
               <a class="button button-secondary" href="https://www.youtube.com/@epicbirdguy" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
             </div>
+            <div class="card trailer-card" style="margin-top:24px">
+              <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/0fRBVG-NsZ4" title="Brick Brawl game trailer" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+              <div class="trailer-caption"><div><h3>Brick Brawl trailer</h3><p>Check out the game, then jump in and play.</p></div><a class="button button-primary" href="https://www.roblox.com/games/91928230485705/Brick-Brawl" target="_blank" rel="noopener noreferrer">Play Brick Brawl ↗</a></div>
+            </div>
           </div>
           <div class="mascot-card">
             <span class="spark one" aria-hidden="true">✦</span><span class="spark two" aria-hidden="true">✧</span><span class="spark three" aria-hidden="true">✦</span>
@@ -197,9 +232,10 @@
           <div class="section-heading"><div><p class="kicker">Player one</p><h2>A creator at heart.</h2></div><p>From the first game idea to the menus, mechanics, and moments players remember.</p></div>
           <div class="about-grid">
             <div class="card about-copy">
-              <p>I’m an independent game developer and gaming creator focused on making original experiences on Roblox. I like getting hands-on with the whole process: prototyping gameplay, scripting systems, shaping the UI, and iterating on how it all feels to play.</p>
-              <p>My projects bring together multiplayer challenges, character progression, creative tools, and colorful game-inspired design. I’m always experimenting with new mechanics and concepts.</p>
+              <p>I’m Epic Bird Guy, an independent game developer and gaming creator focused on making original experiences in Roblox Studio. I like building game systems, designing UI, and making playful experiences. I’m a pansexual, aromantic, demiboy queer person who likes Piggy, Fall Guys, and other games—and I really don’t like Blender.</p>
+              <p>Most of the work in my games is my own. I sometimes use GitHub Copilot and ChatGPT for complicated bits, bug fixes, and UI animation help; the rest is me learning, building, and iterating.</p>
               <p>You may also know me by my previous creator name, <strong>BirdyBirdyFG</strong>.</p>
+              <div class="about-details"><p>Friends: <a href="https://www.youtube.com/@nightttroblox" target="_blank" rel="noopener noreferrer">Highlite</a>, <a href="https://www.youtube.com/@Thenonbodyguy" target="_blank" rel="noopener noreferrer">Deni</a>, and DudRedGuy.</p><p>Discord: <strong>@epic_birdguy</strong> · <a href="https://discord.gg/W3qzDv9b82" target="_blank" rel="noopener noreferrer">Join my server ↗</a></p></div>
             </div>
             <aside class="card about-note"><blockquote>“Build a world, make it <span>fun to play</span>, then keep making it better.”</blockquote><p class="note-label">MY CREATOR MINDSET</p></aside>
           </div>
@@ -208,7 +244,7 @@
 
       <section class="section" id="projects">
         <div class="wrap">
-          <div class="section-heading"><div><p class="kicker">Things I’m building</p><h2>Games, not just ideas.</h2></div><p>Two original Roblox projects, each with its own systems, style, and multiplayer energy.</p></div>
+          <div class="section-heading"><div><p class="kicker">Things I’m building</p><h2>Games, not just ideas.</h2></div><p>From early experiments to original Roblox projects, each has its own systems, style, and story.</p></div>
           <div class="projects">
             <article class="card project-card">
               <div class="project-banner brick-banner"><span class="project-index">PROJECT 01 / FIGHTING</span><h3>Brick Brawl</h3></div>
@@ -216,7 +252,8 @@
                 <p>An original R6 multiplayer fighter built around character abilities, competitive last-player-standing rounds, and ongoing progression.</p>
                 <div class="tag-row"><span class="tag">ROBLOX</span><span class="tag">LUAU</span><span class="tag">MULTIPLAYER</span></div>
                 <ul class="feature-list"><li>Characters, selection &amp; unlocks</li><li>Unique character abilities</li><li>Matchmaking &amp; round flow</li><li>Training Grounds &amp; dummies</li><li>XP, badges &amp; progression</li><li>VIP, voting &amp; rerolls</li><li>Custom loading screens</li><li>Private playtesting</li></ul>
-                <div class="project-footer"><strong>Season 5</strong> and multiple substantial updates released.</div>
+                <div class="project-footer"><strong>Released:</strong> December 9, 2025 · Season 5 and multiple substantial updates.</div>
+                <div class="project-links"><a class="button button-primary" href="https://www.roblox.com/games/91928230485705/Brick-Brawl" target="_blank" rel="noopener noreferrer">Play Brick Brawl ↗</a></div>
               </div>
             </article>
             <article class="card project-card">
@@ -225,7 +262,26 @@
                 <p>A game-show-inspired multiplayer party game with obstacle-course challenges, original modes, cosmetics, and player-created maps.</p>
                 <div class="tag-row"><span class="tag">ROBLOX</span><span class="tag">PARTY GAME</span><span class="tag">MAP BUILDER</span></div>
                 <ul class="feature-list"><li>Race, points &amp; survival rounds</li><li>Solo, duos &amp; squads</li><li>Parties for up to four</li><li>Diving, grabbing &amp; obstacles</li><li>Locker, shop &amp; customization</li><li>Rewards &amp; currencies</li><li>Controller support</li><li>Save and publish maps</li></ul>
-                <div class="project-footer"><strong>Creator maps:</strong> save slots, Most Popular, Developer Picks &amp; Recently Published.</div>
+                <div class="project-footer"><strong>Released:</strong> October 22, 2026 · Creator maps: save slots, Most Popular, Developer Picks &amp; Recently Published.</div>
+                <div class="project-links"><a class="button button-primary" href="https://www.roblox.com/games/137099395730323/Slop-Zone" target="_blank" rel="noopener noreferrer">Play Slop Zone ↗</a></div>
+              </div>
+            </article>
+          </div>
+          <div class="projects projects-archive">
+            <article class="card project-card">
+              <div class="project-banner happi-banner"><span class="project-index">PROJECT 03 / COLLECTATHON</span><h3>Find The Happi Rock</h3></div>
+              <div class="project-content">
+                <p>A cheerful rock-collecting adventure featuring 42 different rocks with cute designs, spread across four maps.</p>
+                <div class="tag-row"><span class="tag">ROBLOX</span><span class="tag">COLLECTION</span><span class="tag">MADE AUG 7, 2025</span></div>
+                <ul class="feature-list"><li>42 rocks to collect</li><li>Spawn, Desert, Temple &amp; Snow</li><li>Diving</li><li>Rolling</li><li>Double jumping</li><li>Emoting</li></ul>
+              </div>
+            </article>
+            <article class="card project-card">
+              <div class="project-banner zombie-banner"><span class="project-index">PROJECT 04 / FIRST ATTEMPT</span><h3>Zombie Escape</h3></div>
+              <div class="project-content">
+                <p>My May 2025 zombie escape attempt: a rough first project made with free models and ChatGPT-written code. It had buggy, unfair mechanics and some truly horrible maps—definitely a failure, but also a learning experience.</p>
+                <div class="tag-row"><span class="tag">ROBLOX</span><span class="tag">RELEASED MAY 14, 2025</span><span class="tag">LESSON LEARNED</span></div>
+                <div class="project-links"><a class="button button-primary" href="https://www.roblox.com/games/139347672836462/Zombie-Escape" target="_blank" rel="noopener noreferrer">View Zombie Escape ↗</a><a class="button button-secondary" href="https://www.youtube.com/watch?v=5wM8j70wIVc" target="_blank" rel="noopener noreferrer">Watch trailer ↗</a></div>
               </div>
             </article>
           </div>
@@ -265,6 +321,27 @@
             <div class="milestone"><strong>~250</strong><span>community members at an earlier milestone</span></div>
           </div>
           <p class="milestone-note">These are milestones reported during development, not live counters.</p>
+        </div>
+      </section>
+
+      <section class="section" id="commissions">
+        <div class="wrap">
+          <div class="section-heading"><div><p class="kicker">Work together</p><h2>Commissions &amp; collabs.</h2></div><p>Small Roblox projects and creative help, with clear limits on what I can take on.</p></div>
+          <div class="service-grid">
+            <article class="card service-card">
+              <p class="kicker">COMMISSION SLOT</p><h3>Roblox help</h3><div class="price">500 Robux</div>
+              <p>Choose one of these kinds of help:</p>
+              <ul class="service-list"><li>Upgrade or redesign your Roblox UI to your preferences, as long as it’s reasonably scoped and possible in Roblox Studio.</li><li>A small model build (I’m a little less keen on modeling, so let’s discuss the scope first).</li><li>AI help for your game for up to 30 minutes.</li></ul>
+              <p class="disclaimer">We’ll agree on the exact task before starting. I can’t promise complex or unlimited work.</p>
+            </article>
+            <article class="card service-card">
+              <p class="kicker">LOOKING FOR HELP</p><h3>Want to build together?</h3>
+              <p>I’d love to meet people who are good at:</p>
+              <ul class="hiring-list"><li><strong>Blender</strong><span>Anyone who uses Blender</span></li><li><strong>Modeling</strong><span>Good modelers</span></li><li><strong>Map making</strong><span>Good map makers</span></li></ul>
+              <p class="disclaimer">I don’t currently have enough money to pay collaborators, but it’d be really nice if you contribute :D Please reach out only if you’re happy to discuss an unpaid collaboration.</p>
+              <a class="button button-secondary" href="https://discord.gg/W3qzDv9b82" target="_blank" rel="noopener noreferrer">Talk on Discord ↗</a>
+            </article>
+          </div>
         </div>
       </section>
 
