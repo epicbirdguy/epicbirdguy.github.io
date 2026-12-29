@@ -117,6 +117,7 @@
       .trailer-caption p { margin: 0; color: var(--muted); font-size: .85rem; }
       .trailer-caption .button { flex: 0 0 auto; padding: 9px 12px; font-size: .8rem; }
       .skills-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 13px; }
+      .skills-grid .skill-card-wide { grid-column: span 2; }
       .skill-card { min-height: 158px; padding: 19px; }
       .skill-icon { display: inline-grid; width: 34px; height: 34px; margin-bottom: 13px; place-items: center; border: 1px solid rgba(255,216,77,.25); border-radius: 8px; background: rgba(255,216,77,.09); color: var(--yellow); font: 700 .9rem var(--pixel); }
       .skill-card h3 { margin-bottom: 7px; font-size: 1rem; }
@@ -137,18 +138,6 @@
       .milestone strong { display: block; margin-bottom: 6px; color: var(--yellow); font-size: 1.65rem; letter-spacing: -.05em; }
       .milestone span { color: var(--muted); font-size: .82rem; }
       .milestone-note { margin: 15px 0 0; color: #92879f; font-size: .76rem; }
-      .service-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
-      .service-card { padding: 25px; }
-      .service-card h3 { margin-bottom: 8px; }
-      .service-card p { color: var(--muted); }
-      .price { margin: 14px 0; color: var(--yellow); font-size: 1.7rem; font-weight: 850; letter-spacing: -.04em; }
-      .service-list { padding-left: 19px; margin-bottom: 0; color: #ddd5e9; }
-      .service-list li + li { margin-top: 7px; }
-      .disclaimer { margin: 16px 0 0; color: var(--muted); font-size: .84rem; }
-      .hiring-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 11px; padding: 0; margin: 15px 0 0; list-style: none; }
-      .hiring-list li { padding: 14px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel-light); }
-      .hiring-list strong { display: block; margin-bottom: 4px; color: var(--yellow); }
-      .hiring-list span { color: var(--muted); font-size: .8rem; }
       .link-groups { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
       .link-group { padding: 21px; }
       .link-group h3 { margin-bottom: 12px; font-size: 1.05rem; }
@@ -172,10 +161,9 @@
         .section-heading { align-items: start; flex-direction: column; gap: 12px; }
         .projects { grid-template-columns: 1fr; }
         .link-groups { grid-template-columns: 1fr 1fr; }
-        .service-grid { grid-template-columns: 1fr; }
-        .hiring-list { grid-template-columns: 1fr; }
         .trailer-caption { align-items: start; flex-direction: column; }
         .skills-grid { grid-template-columns: 1fr 1fr; }
+        .skills-grid .skill-card-wide { grid-column: span 1; }
         .milestones { grid-template-columns: 1fr 1fr; }
         .contact { align-items: start; flex-direction: column; padding: 29px; }
         .menu-button { display: inline-block; }
@@ -210,7 +198,6 @@
           <a href="#projects">Projects</a>
           <a href="#skills">Skills</a>
           <a href="#creator">Videos</a>
-          <a href="#commissions">Commissions</a>
           <a href="#links">Links</a>
           <a class="nav-cta" href="#contact">Say hello ↗</a>
         </div>
@@ -307,12 +294,14 @@
 
       <section class="section" id="skills">
         <div class="wrap">
-          <div class="section-heading"><div><p class="kicker">My toolkit</p><h2>Ideas into experiences.</h2></div><p>Practical, project-based skills built by making games and sharing them.</p></div>
+          <div class="section-heading"><div><p class="kicker">My toolkit</p><h2>Skills</h2></div><p>Practical, project-based skills built by making games and sharing them.</p></div>
           <div class="skills-grid">
             <article class="card skill-card"><span class="skill-icon" aria-hidden="true">{ }</span><h3>Game development</h3><p>Roblox Studio, Luau / Roblox Lua, gameplay mechanics</p></article>
             <article class="card skill-card"><span class="skill-icon" aria-hidden="true">↗</span><h3>Multiplayer systems</h3><p>Matchmaking, parties, rounds, progression and rewards</p></article>
             <article class="card skill-card"><span class="skill-icon" aria-hidden="true">▦</span><h3>Game UI &amp; design</h3><p>Roblox GUI systems, interfaces and player experience</p></article>
-            <article class="card skill-card"><span class="skill-icon" aria-hidden="true">▶</span><h3>Video &amp; content</h3><p>Filmora, editing, thumbnails and promotional videos</p></article>
+            <article class="card skill-card"><span class="skill-icon" aria-hidden="true">▶</span><h3>Video editing</h3><p>Wondershare Filmora, gameplay edits, promos, Shorts, audio balancing and pacing</p></article>
+            <article class="card skill-card"><span class="skill-icon" aria-hidden="true">✎</span><h3>Drawing</h3><p>I can draw a little and use it for creative concepts, artwork and visual ideas</p></article>
+            <article class="card skill-card skill-card-wide"><span class="skill-icon" aria-hidden="true">★</span><h3>Community leadership</h3><p>Leading projects, managing playtesting and building player communities around my games</p></article>
           </div>
           <div class="tag-row" style="margin-top:18px"><span class="tag">VISUAL STUDIO CODE</span><span class="tag">GITHUB COPILOT</span><span class="tag">CODEX</span><span class="tag">ANTIGRAVITY</span><span class="tag">WONDERSHARE FILMORA</span></div>
         </div>
@@ -338,27 +327,6 @@
             <div class="milestone"><strong>~250</strong><span>community members at an earlier milestone</span></div>
           </div>
           <p class="milestone-note">These are milestones reported during development, not live counters.</p>
-        </div>
-      </section>
-
-      <section class="section" id="commissions">
-        <div class="wrap">
-          <div class="section-heading"><div><p class="kicker">Work together</p><h2>Commissions &amp; collabs.</h2></div><p>Small Roblox projects and creative help, with clear limits on what I can take on.</p></div>
-          <div class="service-grid">
-            <article class="card service-card">
-              <p class="kicker">COMMISSION SLOT</p><h3>Roblox help</h3><div class="price">500 Robux</div>
-              <p>Choose one of these kinds of help:</p>
-              <ul class="service-list"><li>Upgrade or redesign your Roblox UI to your preferences, as long as it’s reasonably scoped and possible in Roblox Studio.</li><li>A small model build (I’m a little less keen on modeling, so let’s discuss the scope first).</li><li>AI help for your game for up to 30 minutes.</li></ul>
-              <p class="disclaimer">We’ll agree on the exact task before starting. I can’t promise complex or unlimited work.</p>
-            </article>
-            <article class="card service-card">
-              <p class="kicker">LOOKING FOR HELP</p><h3>Want to build together?</h3>
-              <p>I’d love to meet people who are good at:</p>
-              <ul class="hiring-list"><li><strong>Blender</strong><span>Anyone who uses Blender</span></li><li><strong>Modeling</strong><span>Good modelers</span></li><li><strong>Map making</strong><span>Good map makers</span></li></ul>
-              <p class="disclaimer">I don’t currently have enough money to pay collaborators, but it’d be really nice if you contribute :D Please reach out only if you’re happy to discuss an unpaid collaboration.</p>
-              <a class="button button-secondary" href="https://discord.gg/W3qzDv9b82" target="_blank" rel="noopener noreferrer">Talk on Discord ↗</a>
-            </article>
-          </div>
         </div>
       </section>
 
