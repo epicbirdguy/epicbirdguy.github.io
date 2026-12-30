@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#22242a">
+    <meta name="description" content="Meet the brawlers, explore the maps, and see the features in Brick Brawl, an original Roblox multiplayer fighter by epic bird guy.">
+    <link rel="icon" type="image/png" href="profile.png">
+    <title>Brick Brawl — epic bird guy</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --ink: #f1f2f4;
+        --muted: #b6bbc5;
+        --night: #22242a;
+        --panel: #181a20;
+        --panel-light: #20232a;
+        --yellow: #ffd84d;
+        --line: #343841;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        color: var(--ink);
+        background: linear-gradient(rgba(34, 36, 42, .78), rgba(34, 36, 42, .86)), url("background.jpg") center / cover fixed;
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        line-height: 1.6;
+      }
+      a { color: inherit; }
+      a:focus-visible { outline: 3px solid var(--yellow); outline-offset: 4px; }
+      .wrap { width: min(1040px, calc(100% - 32px)); margin-inline: auto; }
+      .topbar { position: sticky; top: 0; z-index: 3; border-bottom: 1px solid var(--line); background: #181a20; }
+      .nav { min-height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+      .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--yellow); font-weight: 800; text-decoration: none; }
+      .brand img { width: 32px; height: 32px; border: 2px solid var(--yellow); border-radius: 7px; object-fit: cover; }
+      .back { color: var(--muted); font-size: .9rem; text-decoration: none; }
+      .back:hover { color: var(--yellow); }
+      main { width: min(1040px, calc(100% - 32px)); margin: 20px auto; padding: 28px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
+      .hero { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: center; }
+      .hero img { display: block; width: 100%; max-height: 340px; border: 1px solid var(--line); border-radius: 8px; object-fit: cover; }
+      .eyebrow { margin: 0 0 8px; color: var(--yellow); font-size: .78rem; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; }
+      h1 { margin: 0 0 12px; font-size: clamp(2.4rem, 6vw, 4rem); line-height: 1.05; letter-spacing: -.05em; }
+      h2 { margin: 0 0 16px; font-size: 1.6rem; letter-spacing: -.035em; }
+      h3 { margin: 0 0 6px; font-size: 1rem; }
+      p { color: var(--muted); }
+      .hero p { margin-bottom: 20px; }
+      .buttons { display: flex; flex-wrap: wrap; gap: 10px; }
+      .button { display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; border: 1px solid #555b66; border-radius: 6px; font-size: .88rem; font-weight: 750; text-decoration: none; }
+      .button-primary { border-color: var(--yellow); background: var(--yellow); color: #22242a; }
+      .button:hover { border-color: var(--yellow); }
+      .section { margin-top: 40px; }
+      .section-intro { margin: -7px 0 17px; }
+      .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+      .stat, .feature { padding: 16px; border: 1px solid var(--line); border-radius: 7px; background: var(--panel-light); }
+      .stat strong { display: block; color: var(--yellow); font-size: 1.6rem; line-height: 1.2; }
+      .stat span { color: var(--muted); font-size: .83rem; }
+      .features { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+      .feature p { margin: 0; font-size: .9rem; }
+      .maps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+      .map { padding: 16px; border-left: 3px solid var(--yellow); border-radius: 5px; background: var(--panel-light); }
+      .map p { margin: 0; font-size: .86rem; }
+      .video-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+      .video { overflow: hidden; border: 1px solid var(--line); border-radius: 8px; background: var(--panel-light); }
+      .video-frame { position: relative; aspect-ratio: 16 / 9; background: #111; }
+      .video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+      .video-copy { padding: 13px 15px; }
+      .video-copy p { margin: 0; font-size: .85rem; }
+      .footer { margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: .82rem; }
+      @media (max-width: 700px) {
+        main { padding: 20px 16px; }
+        .hero { grid-template-columns: 1fr; }
+        .hero img { max-height: 260px; }
+        .stats { grid-template-columns: repeat(2, 1fr); }
+        .maps { grid-template-columns: 1fr 1fr; }
+      }
+      @media (max-width: 460px) {
+        .features, .video-grid { grid-template-columns: 1fr; }
+        .maps { grid-template-columns: 1fr; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <nav class="nav wrap" aria-label="Main navigation">
+        <a class="brand" href="index.html"><img src="icon.png" alt="">epic bird guy</a>
+        <a class="back" href="index.html#about">← Back to About</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Roblox · Multiplayer fighter · Released December 9, 2025</p>
+          <h1>Brick Brawl</h1>
+          <p>An original R6 multiplayer fighting game with a roster of brawlers, distinct abilities, competitive rounds, and maps with their own hazards and gimmicks.</p>
+          <div class="buttons">
+            <a class="button button-primary" href="https://www.roblox.com/games/91928230485705/Brick-Brawl" target="_blank" rel="noopener noreferrer">Play Brick Brawl ↗</a>
+            <a class="button" href="https://www.youtube.com/watch?v=CiC2olZXbnw" target="_blank" rel="noopener noreferrer">TUBOS collaboration trailer ↗</a>
+          </div>
+        </div>
+        <img src="BrickBrawl.png" alt="Brick Brawl game artwork">
+      </section>
+
+      <section class="section">
+        <h2>Pick your brawler</h2>
+        <p class="section-intro">There are 15 different brawlers to choose from, with playstyles ranging from close combat and ranged attacks to healing and escaping danger.</p>
+        <div class="stats">
+          <div class="stat"><strong>15</strong><span>different brawlers</span></div>
+          <div class="stat"><strong>36</strong><span>skins across the roster</span></div>
+          <div class="stat"><strong>3</strong><span>starter brawlers on joining</span></div>
+          <div class="stat"><strong>7</strong><span>maps, plus 3 rare special rounds</span></div>
+        </div>
+        <div class="features" style="margin-top:12px">
+          <article class="feature"><h3>Try different playstyles</h3><p>New players receive three brawlers when they join, each with a different style of gameplay to help them find what they like.</p></article>
+          <article class="feature"><h3>Unlock and customize</h3><p>After purchasing a brawler, players can buy skins for them. There are currently 36 skins across all brawlers.</p></article>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Abilities, movement &amp; rounds</h2>
+        <div class="features">
+          <article class="feature"><h3>Three abilities per brawler</h3><p>Each brawler has three abilities. The first is their M1, such as a sword attack or punch, with a cooldown under three seconds. Their second and third abilities are unique to that character.</p></article>
+          <article class="feature"><h3>Stamina-fueled action</h3><p>A stamina system lets players move faster instead of walking slowly all the time, adding more action to the gameplay.</p></article>
+          <article class="feature"><h3>Map voting</h3><p>Players can vote on maps, so the lobby can choose what to play next (and hopefully skip the Cave map when it’s not popular).</p></article>
+          <article class="feature"><h3>Special rounds</h3><p>Alongside the regular map rotation, Brick Brawl includes three special rare rounds.</p></article>
+          <article class="feature"><h3>Progression &amp; rewards</h3><p>Character ownership and selection, experience, badges, titles, a Battle Pass, and unlockable content give players reasons to keep brawling.</p></article>
+          <article class="feature"><h3>More game systems</h3><p>Matchmaking and round management, voting, VIP passes, interactive shops, emotes, profiles, rerolls, and Training Grounds.</p></article>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Maps with their own twists</h2>
+        <p class="section-intro">There are about seven maps, and each one has a unique gimmick that changes how a round plays.</p>
+        <div class="maps">
+          <article class="map"><h3>Sewers</h3><p>Rising poison adds pressure as the round goes on.</p></article>
+          <article class="map"><h3>Lava</h3><p>Damaging lava makes the arena itself a threat.</p></article>
+          <article class="map"><h3>Winter</h3><p>Rising hills and slopes shape movement and positioning.</p></article>
+          <article class="map"><h3>More maps</h3><p>Other maps bring their own layouts and gameplay gimmicks.</p></article>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Watch the animations</h2>
+        <p class="section-intro">In-depth videos showing Brick Brawl’s movement and emotes.</p>
+        <div class="video-grid">
+          <article class="video">
+            <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/_lPOC0F6QV8" title="Brick Brawl basic movement animations" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+            <div class="video-copy"><h3>Basic movements</h3><p>Movement animation showcase.</p></div>
+          </article>
+          <article class="video">
+            <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/hVKSEDI95_M" title="Brick Brawl emote animations" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+            <div class="video-copy"><h3>Emotes</h3><p>Emote animation showcase.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <p class="footer">Brick Brawl · An original game by epic bird guy · <a href="index.html#about">Back to portfolio</a></p>
+    </main>
+  </body>
+</html>
