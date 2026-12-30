@@ -247,12 +247,18 @@
       .link-list a, .link-list .link-text { border-color: var(--line); border-radius: 6px; }
       .link-list a:hover { border-color: var(--yellow); color: var(--yellow); }
       .link-list a span { color: var(--yellow); }
+      .current-work { margin-top: 36px; padding: 18px; border: 1px solid rgba(255,216,77,.55); border-left: 4px solid var(--yellow); border-radius: 8px; background: rgba(255,216,77,.06); }
+      .current-work .about-subsection { margin-top: 0; }
+      .project-card-featured { grid-column: 1 / -1; }
+      .project-card-featured .project-art { height: 300px; }
       @media (max-width: 760px) {
         main { width: min(100% - 20px, 1040px); margin: 10px auto; }
         .hero { padding: 36px 0; }
         .hero-grid { grid-template-columns: 1fr; gap: 22px; }
         .section { padding: 32px 0; }
         .section-heading { gap: 8px; }
+        .project-card-featured .project-art { height: 190px; }
+        .current-work { padding: 14px; }
       }
     </style>
   </head>
@@ -307,7 +313,7 @@
             </div>
           </div>
         </div>
-        <div class="wrap about-subsection">
+        <div class="wrap about-subsection current-work">
           <div class="section-heading"><div><p class="kicker">Currently working on</p><h2>Slop Zone</h2></div><p>My current game project: a game-show-inspired multiplayer party game with obstacle-course challenges, original modes, cosmetics, and player-created maps.</p></div>
           <article class="card project-card">
             <img class="project-art" src="SlopZone.png" alt="Slop Zone game artwork" loading="lazy">
@@ -340,7 +346,7 @@
                 <ul class="feature-list"><li>42 rocks to collect</li><li>Spawn, Desert, Temple &amp; Snow</li><li>Diving</li><li>Rolling</li><li>Double jumping</li><li>Emoting</li></ul>
               </div>
             </article>
-            <article class="card project-card">
+            <article class="card project-card project-card-featured">
               <div class="project-banner brick-banner"><span class="project-index">PROJECT 03 / FIGHTING</span><h3>Brick Brawl</h3></div>
               <img class="project-art" src="BrickBrawl.png" alt="Brick Brawl game artwork" loading="lazy">
               <div class="project-content">
