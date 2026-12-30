@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#22242a">
+    <meta name="description" content="Slop Zone development updates from epic bird guy, listed in release order.">
+    <link rel="icon" type="image/png" href="profile.png">
+    <title>Slop Zone Updates — epic bird guy</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --ink: #f1f2f4;
+        --muted: #b6bbc5;
+        --night: #22242a;
+        --panel: #181a20;
+        --panel-light: #20232a;
+        --yellow: #ffd84d;
+        --line: #343841;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        color: var(--ink);
+        background: linear-gradient(rgba(34, 36, 42, .78), rgba(34, 36, 42, .86)), url("background.jpg") center / cover fixed;
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        line-height: 1.6;
+      }
+      a { color: inherit; }
+      a:focus-visible { outline: 3px solid var(--yellow); outline-offset: 4px; }
+      .wrap { width: min(940px, calc(100% - 32px)); margin-inline: auto; }
+      .topbar { position: sticky; top: 0; z-index: 3; border-bottom: 1px solid var(--line); background: #181a20; }
+      .nav { min-height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+      .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--yellow); font-weight: 800; text-decoration: none; }
+      .brand img { width: 32px; height: 32px; border: 2px solid var(--yellow); border-radius: 7px; object-fit: cover; }
+      .back { color: var(--muted); font-size: .9rem; text-decoration: none; }
+      .back:hover { color: var(--yellow); }
+      main { width: min(940px, calc(100% - 32px)); margin: 20px auto; padding: 28px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
+      .intro { margin-bottom: 28px; }
+      .eyebrow { margin: 0 0 8px; color: var(--yellow); font-size: .78rem; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; }
+      h1 { margin: 0 0 8px; font-size: clamp(2.2rem, 6vw, 3.4rem); line-height: 1.05; letter-spacing: -.05em; }
+      .intro p:last-child { margin-bottom: 0; color: var(--muted); }
+      .updates { display: grid; gap: 12px; }
+      .update { padding: 19px; border: 1px solid var(--line); border-left: 3px solid var(--yellow); border-radius: 7px; background: var(--panel-light); }
+      .update h2 { margin: 0 0 12px; font-size: 1.13rem; }
+      .update ul { display: grid; gap: 7px; padding-left: 20px; margin: 0; color: var(--muted); }
+      .update li::marker { color: var(--yellow); }
+      .aside { color: var(--muted); font-size: .9rem; }
+      .footer { margin-top: 30px; padding-top: 17px; border-top: 1px solid var(--line); color: var(--muted); font-size: .82rem; }
+      .footer a { color: var(--yellow); }
+      @media (max-width: 600px) {
+        main { width: min(100% - 20px, 940px); margin: 10px auto; padding: 20px 15px; }
+        .update { padding: 15px; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <nav class="nav wrap" aria-label="Main navigation">
+        <a class="brand" href="index.html"><img src="icon.png" alt="">epic bird guy</a>
+        <a class="back" href="index.html#about">← Back to portfolio</a>
+      </nav>
+    </header>
+    <main>
+      <header class="intro">
+        <p class="eyebrow">Development log · Roblox</p>
+        <h1>Slop Zone updates</h1>
+        <p>Update notes in the date order they were shared. Dates weren’t included, so entries are shown in the order provided.</p>
+      </header>
+      <div class="updates">
+        <article class="update">
+          <h2>Advanced Parties Update</h2>
+          <ul>
+            <li>Added party chat with custom emojis.</li>
+            <li>Added party settings for visibility, maximum players, and who can join.</li>
+            <li>Improved party invites and added party codes.</li>
+            <li>Fixed mobile and console UI scaling.</li>
+            <li>Grabbing is still a little broken for now.</li>
+          </ul>
+        </article>
+        <article class="update">
+          <h2>Climbing and Building Update</h2>
+          <ul>
+            <li>Fixed offset and sizing issues with some text boxes.</li>
+            <li>Added the very early stages of Build Mode, with blocks and a work-in-progress UI.</li>
+            <li>Added grabbing and climbing onto parts: walk off a part or platform while holding Left Shift or controller RT, or jump toward the side of a part while holding grab.</li>
+            <li>Added new finish-line models.</li>
+            <li>Hammers and spinners now work; a test map was planned.</li>
+            <li>Adjusted lighting slightly.</li>
+            <li>Fixed moving while respawning and a random character-pausing bug.</li>
+            <li>The top bar sometimes didn’t disappear when it should; a fix and visual update were planned.</li>
+          </ul>
+        </article>
+        <article class="update">
+          <h2>Map Publishing Update</h2>
+          <ul>
+            <li>Added grabbing to Build Mode maps.</li>
+            <li>Added map publishing. At the time, players could publish one map; publishing locked Build Mode and saving until save slots were added.</li>
+            <li>Added the ability to name maps.</li>
+            <li>Added Show Selector sections: Most Popular, Developer Picks, and Recently Published.</li>
+            <li>Player-built maps acted like Slop Zone maps and were limited to Survival mode for testing.</li>
+          </ul>
+        </article>
+        <article class="update">
+          <h2>Save Slots Update</h2>
+          <ul>
+            <li>Added nine save slots: three free slots and six paid slots, priced from 30 to 70 Robux.</li>
+            <li>Moved save, load, delete, and publish actions into the save-slot interface.</li>
+          </ul>
+        </article>
+        <article class="update">
+          <h2>Build Mode Expansion</h2>
+          <ul>
+            <li>Added colours, materials, and a picker to find similar block types.</li>
+            <li>Added Kill, Start, and Finish blocks.</li>
+            <li>Added custom descriptions and image IDs for loading screens and the game selector.</li>
+            <li>Added object scaling.</li>
+            <li>Added a song playlist to Build Mode.</li>
+          </ul>
+        </article>
+        <article class="update">
+          <h2>Build Mode Rework Notice</h2>
+          <ul>
+            <li>Removed Build Mode temporarily while it is reworked.</li>
+            <li>Currency and the shop were announced as upcoming.</li>
+          </ul>
+        </article>
+        <article class="update">
+          <h2>UI and Cosmetic Update</h2>
+          <ul>
+            <li>Added hats and backpacks.</li>
+            <li>Updated much of the main-menu UI, especially the Locker.</li>
+            <li>Added a Rewards UI.</li>
+            <li>Settings and more test rounds were planned next.</li>
+          </ul>
+        </article>
+        <article class="update">
+          <h2>Shop and Test Maps Update</h2>
+          <ul>
+            <li>Added the shop with daily and weekly rotations.</li>
+            <li>Added Shards and Relics. Players earn 100 per round played.</li>
+            <li>Added Lava Obby and Colour Block test maps.</li>
+            <li>Fixed several bugs.</li>
+            <li>A random pausing issue was reported for investigation.</li>
+          </ul>
+        </article>
+        <article class="update">
+          <h2>Settings and Balance Update</h2>
+          <ul>
+            <li>Added settings and fixed the random pausing bug.</li>
+            <li>Nerfed Lava Obby.</li>
+            <li>Restricted Developer Console access to the developer.</li>
+            <li>Reset player progress after Developer Console access had allowed players to change things.</li>
+          </ul>
+        </article>
+        <article class="update">
+          <h2>Holiday Update</h2>
+          <ul>
+            <li>Improved mobile support with illustrated gameplay buttons.</li>
+            <li>Added three shop slots.</li>
+            <li>Added admin commands for the developer.</li>
+            <li>Fixed double-jump-to-dive behavior.</li>
+          </ul>
+        </article>
+        <article class="update">
+          <h2>Minor UI Update</h2>
+          <ul>
+            <li>Updated some UI animations and button designs.</li>
+            <li>Renamed Settings to Options.</li>
+            <li>Adjusted grabbing balance.</li>
+            <li>Added a holographic plinth.</li>
+            <li>Fixed items that couldn’t be equipped.</li>
+          </ul>
+        </article>
+      </div>
+      <p class="footer"><a href="https://www.roblox.com/games/137099395730323/Slop-Zone" target="_blank" rel="noopener noreferrer">Play Slop Zone on Roblox ↗</a> · <a href="index.html#about">Back to portfolio</a></p>
+    </main>
+  </body>
+</html>
