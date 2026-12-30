@@ -164,7 +164,7 @@
         .link-groups { grid-template-columns: 1fr 1fr; }
         .trailer-caption { align-items: start; flex-direction: column; }
         .skills-grid { grid-template-columns: 1fr 1fr; }
-        .video-commission-grid { grid-template-columns: 1fr; }
+        .video-commission-grid { grid-template-columns: 1fr 1fr; }
         .skills-grid .skill-card-wide { grid-column: span 1; }
         .milestones { grid-template-columns: 1fr 1fr; }
         .contact { align-items: start; flex-direction: column; padding: 29px; }
@@ -183,6 +183,7 @@
         .milestones { gap: 7px; }
         .milestone { padding: 14px 10px; }
         .link-groups { grid-template-columns: 1fr; }
+        .video-commission-grid { grid-template-columns: 1fr; }
         .footer-inner { flex-direction: column; }
       }
       @media (prefers-reduced-motion: reduce) {
@@ -241,19 +242,23 @@
       .milestone strong { color: var(--yellow); }
       .contact { padding: 28px; border-color: var(--line); border-radius: 8px; }
       .about-subsection { margin-top: 36px; }
-      .service-card { max-width: 760px; }
+      .service-card { max-width: none; height: 100%; }
       .service-card h3 { margin-bottom: 8px; color: var(--yellow); }
       .service-card p { color: var(--muted); }
       .service-card a { color: var(--yellow); text-underline-offset: 3px; }
-      .video-commission-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+      .video-commission-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; gap: 12px; }
       .video-commission { max-width: none; }
-      .intro-preview { width: min(100%, 300px); margin-top: 16px; }
+      .commission-price { display: block; margin-bottom: 12px; color: var(--yellow); font-size: 1.35rem; font-weight: 800; }
+      .intro-preview { width: min(100%, 220px); margin-top: 12px; }
       .intro-preview .video-frame { overflow: hidden; border: 1px solid var(--line); border-radius: 6px; }
       .thumb-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
       .thumb-gallery figure { margin: 0; }
-      .thumb-gallery img, .performance-image { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; background: var(--panel-light); }
+      .thumb-gallery img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid var(--line); border-radius: 6px; background: var(--panel-light); }
       .thumb-gallery figcaption { margin-top: 5px; color: var(--muted); font-size: .76rem; }
-      .performance-image { margin-top: 14px; max-height: 260px; object-fit: contain; }
+      .performance-image { display: block; width: 100%; max-height: 110px; margin-top: 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel-light); object-fit: contain; }
+      .commission-terms { margin-top: 14px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 7px; background: var(--panel-light); }
+      .commission-terms p { margin: 0; font-size: .88rem; }
+      .commission-terms p + p { margin-top: 6px; }
       .link-list a, .link-list .link-text { border-color: var(--line); border-radius: 6px; }
       .link-list a:hover { border-color: var(--yellow); color: var(--yellow); }
       .link-list a span { color: var(--yellow); }
@@ -446,34 +451,35 @@
           </div>
           <div class="tag-row" style="margin-top:18px"><span class="tag">VISUAL STUDIO CODE</span><span class="tag">GITHUB COPILOT</span><span class="tag">CODEX</span><span class="tag">ANTIGRAVITY</span><span class="tag">WONDERSHARE FILMORA</span></div>
           <div class="about-subsection">
-            <div class="section-heading"><div><p class="kicker">Work with me</p><h2>Commissions</h2></div><p>Roblox Studio help for a clear, agreed scope.</p></div>
-            <article class="card service-card">
-              <h3>600 Robux</h3>
-              <p>Payment is accepted only through Roblox Plus or a Roblox group. Payment must be sent before I start working.</p>
-              <p>If you’re unhappy with the result, I’ll reverse the changes and give you a refund.</p>
-              <p class="disclaimer">To discuss a commission, email <a href="mailto:skibidimonstern@gmail.com">skibidimonstern@gmail.com</a> or message me on Discord: <strong>epic_birdguy</strong>.</p>
-            </article>
+            <div class="section-heading"><div><p class="kicker">Work with me</p><h2>Commissions</h2></div><p>Pick the kind of help that fits your project.</p></div>
             <div class="video-commission-grid">
               <article class="card service-card video-commission">
-                <h3>Simple video edit — 500 Robux</h3>
-                <p>A straightforward edit focused mostly on cuts, plus an intro in my Epic Bird Guy style. The intro takes about 30 minutes to make, without breaks.</p>
-                <p>Preview the intro style:</p>
-                <div class="intro-preview">
-                  <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/S4SPT4idWBg" title="Epic Bird Guy intro style preview" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-                </div>
+                <h3>Roblox Studio help</h3>
+                <span class="commission-price">600 Robux</span>
+                <p>Help with Roblox Studio work for a clear, agreed scope.</p>
               </article>
               <article class="card service-card video-commission">
-                <h3>Detailed video edit — 1,000 Robux</h3>
+                <h3>Simple video edit</h3>
+                <span class="commission-price">500 Robux</span>
+                <p>A straightforward edit focused mostly on cuts, plus an intro in my Epic Bird Guy style. The intro takes about 30 minutes to make, without breaks.</p>
+                <div class="intro-preview"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/S4SPT4idWBg" title="Epic Bird Guy intro style preview" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div></div>
+              </article>
+              <article class="card service-card video-commission">
+                <h3>Detailed video edit</h3>
+                <span class="commission-price">1,000 Robux</span>
                 <p>A more detailed, high-effort edit with an Epic Bird Guy-style thumbnail included.</p>
                 <div class="thumb-gallery" aria-label="Examples of my video thumbnails">
                   <figure><img src="videoexample1.png" alt="Example of an Epic Bird Guy-style video thumbnail" loading="lazy"><figcaption>Thumbnail example 1</figcaption></figure>
                   <figure><img src="videoexample2.png" alt="Another Epic Bird Guy-style video thumbnail example" loading="lazy"><figcaption>Thumbnail example 2</figcaption></figure>
                 </div>
-                <p>My videos can perform well with this thumbnail style:</p>
                 <img class="performance-image" src="videossuccess.png" alt="Example of video performance using my thumbnail style" loading="lazy">
               </article>
             </div>
-            <p class="disclaimer">Video commission payment and refund terms are the same as above: payment is only through Roblox Plus or a Roblox group and is due before work starts. If you don’t like the result, I’ll reverse the changes and give a refund. Contact me at <a href="mailto:skibidimonstern@gmail.com">skibidimonstern@gmail.com</a> or Discord <strong>epic_birdguy</strong>.</p>
+            <div class="commission-terms">
+              <p><strong>Payment:</strong> The price shown on each option is due before I start. I only accept payment through Roblox Plus or a Roblox group.</p>
+              <p><strong>Not happy with the result?</strong> I’ll reverse the changes and give you a refund.</p>
+              <p><strong>Contact:</strong> <a href="mailto:skibidimonstern@gmail.com">skibidimonstern@gmail.com</a> or Discord <strong>epic_birdguy</strong>.</p>
+            </div>
           </div>
         </div>
       </section>
